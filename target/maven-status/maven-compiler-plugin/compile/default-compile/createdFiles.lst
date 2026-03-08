@@ -1,0 +1,4 @@
+com\retail\dao\ProductDAO.class
+com\retail\util\HibernateUtil.class
+com\retail\main\Main.class
+com\retail\entity\Product.class

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+    "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+    "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+    <session-factory>
+
+        <!-- ─── Database Connection Settings ─── -->
+        <!-- Using MySQL - Change values as per your setup -->
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/retail_db?createDatabaseIfNotExist=true&amp;useSSL=false&amp;serverTimezone=UTC</property>
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">Mohana@2008</property>
+        <!-- Change username/password to your MySQL credentials -->
+
+        <!-- ─── Hibernate Dialect ─── -->
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
+
+        <!-- ─── Show SQL in Console ─── -->
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+
+        <!-- ─── Auto Table Creation ─── -->
+        <!-- update = keeps existing data, create = drops and recreates -->
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <!-- ─── Entity Mapping ─── -->
+        <mapping class="com.retail.entity.Product"/>
+
+    </session-factory>
+</hibernate-configuration>
